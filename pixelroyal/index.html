@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PixelRoyal - Portfólio</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+</head>
+<body>
+    
+    <header class="header">
+        <nav class="navbar">
+            <div class="logo">
+                <h1 class="pixel-text">PixelRoyal</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#portfolio" class="nav-link">Portfólio</a></li>
+                <li><a href="#curiosidades" class="nav-link">Curiosidades</a></li>
+                <li><a href="#contato" class="nav-link">Contato</a></li>
+                <li><button id="login-btn" class="login-btn">Login</button></li>
+            </ul>
+            <div class="mobile-menu-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    
+    <main class="main-content">
+        <!-- Home Section -->
+        <section id="home" class="section active">
+            <div class="hero">
+                <div class="hero-content">
+                    <h2 class="hero-title pixel-text">Guilherme Souza Santos</h2>
+                    <p class="hero-subtitle">Desenvolvedor & Criador de Conteúdo</p>
+                    <div class="hero-buttons">
+                        <button class="btn btn-primary">Ver Projetos</button>
+                        <button class="btn btn-secondary">Contato</button>
+                    </div>
+                </div>
+                <div class="hero-pixel-art">
+                    <div class="pixel-character"></div>
+                </div>
+            </div>
+        </section>
+
+       
+        <section id="portfolio" class="section">
+            <div class="container">
+                <h2 class="section-title pixel-text">Meus Projetos</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <div class="project-image"></div>
+                        <h3>Projeto 1</h3>
+                        <p>Descrição do projeto em desenvolvimento</p>
+                        <button class="btn btn-small">Ver Mais</button>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image"></div>
+                        <h3>Projeto 2</h3>
+                        <p>Descrição do projeto em desenvolvimento</p>
+                        <button class="btn btn-small">Ver Mais</button>
+                    </div>
+                    <div class="project-card">
+                        <div class="project-image"></div>
+                        <h3>Projeto 3</h3>
+                        <p>Descrição do projeto em desenvolvimento</p>
+                        <button class="btn btn-small">Ver Mais</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+       
+        <section id="curiosidades" class="section">
+            <div class="container">
+                <h2 class="section-title pixel-text">Curiosidades</h2>
+                <div class="curiosidades-grid">
+                    <article class="curiosidade-card">
+                        <h3>Curiosidade Tech #1</h3>
+                        <p>Você sabia que o primeiro bug de computador foi literalmente um inseto? Em 1947, Grace Hopper encontrou uma mariposa presa em um relé do computador Harvard Mark II.</p>
+                        <span class="date">15/12/2024</span>
+                    </article>
+                    <article class="curiosidade-card">
+                        <h3>Pixel Art Origins</h3>
+                        <p>A pixel art surgiu por limitações técnicas dos primeiros computadores, mas hoje é uma escolha artística popular em jogos indie e design digital.</p>
+                        <span class="date">10/12/2024</span>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        
+        <section id="contato" class="section">
+            <div class="container">
+                <h2 class="section-title pixel-text">Contato</h2>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <h3>Vamos conversar!</h3>
+                        <p>Entre em contato para projetos, colaborações ou apenas para trocar uma ideia sobre tecnologia.</p>
+                        <div class="contact-links">
+                            <a href="#" class="contact-link">📧 Email</a>
+                            <a href="#" class="contact-link">💼 LinkedIn</a>
+                            <a href="https://github.com/Guilherme-Souza-Dev" class="contact-link">🐙 GitHub</a>
+                        </div>
+                    </div>
+                    <form class="contact-form">
+                        <input type="text" placeholder="Seu nome" required>
+                        <input type="email" placeholder="Seu email" required>
+                        <textarea placeholder="Sua mensagem" required></textarea>
+                        <button type="submit" class="btn btn-primary">Enviar</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    
+    <div id="login-modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <h2 class="pixel-text">Login</h2>
+            <form id="login-form" class="login-form">
+                <input type="text" id="username" placeholder="Usuário" required>
+                <input type="password" id="password" placeholder="Senha" required>
+                <button type="submit" class="btn btn-primary">Entrar</button>
+            </form>
+            <div id="login-message" class="login-message"></div>
+        </div>
+    </div>
+
+    
+    <footer class="footer">
+        <div class="container">
+            <p class="pixel-text">&copy; 2024 Todos os direitos reservados a Guilherme Souza Santos</p>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+    <script src="js/login.js"></script>
+</body>
+</html>
